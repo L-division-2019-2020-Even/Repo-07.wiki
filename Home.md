@@ -13,6 +13,9 @@ Welcome to the Repo-07 wiki!
 |**5.** What is your budget?|it must be around 4,000| Constrains|
 |**6.** How shall the machine start?| it must start after inserting a token| Function|
 |**7.** What all features must a basic version shall include?| It must have an indicator to tell if coin is inserted,and the user must be able to tell when the game begun and when it ended| Functions|
+|**8.** what other features are expected|  it should have sensor to detect the coin  and it should have indicator to indicate the completion of game|functions 
+|**9.** how many hurdles that your game should have?| it should be with minimum 4 to 5 hurdles| functions |
+                                         
 ## 1.2 Basic survey and requirements
 |Observations from survey| Requirements|
 |-------------------------|-------------|
@@ -20,7 +23,39 @@ Welcome to the Repo-07 wiki!
 |materials to be used|materials must be light weight|
 |no of operations| gaming machine should work for at least 8 to 10 hours|
 |size|base should be 2X2 feet and height must be within 1 feet|
-|
+|weight of gaming machine| it should be light weight and easily portable|
+## 1.3 Identifying client's objectives
+|slno| objectives|
+|----|-----------|
+|01|gaming machine should be portable|
+|02|it must be entertaining for all aging groups|
+|03|it should be energy efficient and cost efficient|
+## Problem definition version 1.3
+ design a gaming machine (arcade)which must be entertaining for all aging groups above 3 years old. the machine should be cost efficient and also energy efficient. 
+the machine shall include some mechanical parts (features/operations)also.the machine should be portable.
+ the machine shall be 2X2X1 feet dimensions . 
+overall it should be costing less than or equal to 4000 rupees.and there shall be maximum 5 hurdles. there should be an indicator to indicate the completion of the game/course.and a timer to measure a time taken to complete course .and a separate display to maintain the new high score.. it should stand working for minimum 3 hours(display or exhibition purpose ).there should be a slot to put a token which they  will buy at the counter. special token with unique distinguishable grove such that no other coin can fit in. the game must start after 3 seconds from coin being accepted .. an indicator to indicate status (coin accepted /declined)
+and also slot to return the coin if declined ....  
+
+## 2. Conceptual Design and product Architecture.
+## 2.1 Establishing functions
+|sl no| Functions|
+|-----|----------|
+|1|insert tokens|
+|2|accept coin|
+|3|detect coin|
+|4|store the coin|
+|5|pendulum management|
+|6|trap door|
+|7|rotating track |
+|8|elevating bridge|
+|9|elevating spikes|
+|10|status : indicators|
+|11|indicate game completion|
+
+## 2.2 Function Tree
+  
+
  
 
 
