@@ -52,14 +52,16 @@ This maze game is controlled by joystick. This maze labyrinth uses Arduino nano 
 
 https://create.arduino.cc/projecthub/AhmedAzouz/arduino-marble-maze-labyrinth-bd9ea6?ref=tag&ref_id=games&offset=13
 
-Components Used
+## Components Used
+
 Table 1 Information Collected by various sources
 
-Sl.No.	Components	Mechanism	Links
-1.	Servo Motors	Servo motor works on the PWM (Pulse Width Modulation) principle, which means its angle of rotation is controlled by the duration of pulse applied to its control PIN.	https://engineering.eckovation.com/servo-motor-types-working-principle-explained/
-2.	Arduino board	Arduino is an open source microcontroller which can be easily programmed.	https://www.researchgate.net/publication/326316390_WORKING_PRINCIPLE_OF_ARDUINO_AND_USING_IT_AS_A_TOOL_FOR_STUDY_AND_RESEARCH
-3.	Joystick	A joystick is an input device consisting of a stick that pivots on a base and reports its angle or direction to the device it is controlling.	https://en.wikipedia.org/wiki/Joystick
-4.	Battery	To run motor and other equipment’s.	http://www.qrg.northwestern.edu/projects/vss/docs/power/2-how-do-batteries-work.html
-5.	Wiring And bread board	To make the connections	http://wiring.org.co/learning/tutorials/breadboard/
-6.	Bluetooth module	The Bluetooth modules can transmit and receives the data wirelessly by using two devices. The Bluetooth module can receive and transmits the data from a host system with the help of the host controller interface (HCI).	https://www.edgefxkits.com/blog/interfacing-hc-05-bluetooth-module-with-microcontroller/
-7.	PCB Components	A PCB allows signals and power to be routed between physical devices.	https://learn.sparkfun.com/tutorials/pcb-basics/all
+|Sl.No.|Components|Mechanism|Links|
+|-------|----------|---------|-----|
+|1.|Servo Motors|Servo motor works on the PWM (Pulse Width Modulation) principle, which means its angle of rotation is controlled by the duration of pulse applied to its control PIN.|https://engineering.eckovation.com/servo-motor-types-working-principle-explained/|
+|2.|Arduino board|Arduino is an open source microcontroller which can be easily programmed.|https://www.researchgate.net/publication/326316390_WORKING_PRINCIPLE_OF_ARDUINO_AND_USING_IT_AS_A_TOOL_FOR_STUDY_AND_RESEARCH|
+|3.|Joystick|	A joystick is an input device consisting of a stick that pivots on a base and reports its angle or direction to the device it is controlling.|	https://en.wikipedia.org/wiki/Joystick|
+|4.|Battery|To run motor and other equipment’s.|http://www.qrg.northwestern.edu/projects/vss/docs/power/2-how-do-batteries-work.html|
+|5.|Wiring And bread board|To make the connections|	http://wiring.org.co/learning/tutorials/breadboard/|
+|6.|	Bluetooth module|The Bluetooth modules can transmit and receives the data wirelessly by using two devices. The Bluetooth module can receive and transmits the data from a host system with the help of the host controller interface (HCI).|	https://www.edgefxkits.com/blog/interfacing-hc-05-bluetooth-module-with-microcontroller/|
+|7.|	PCB Components	|A PCB allows signals and power to be routed between physical devices|.	https://learn.sparkfun.com/tutorials/pcb-basics/all|
