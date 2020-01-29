@@ -94,6 +94,41 @@ A puzzle is a game, problem, or toy that tests a person's ingenuity or knowledge
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/unnamed%20(4).jpg)
 
 
-Estimated Cost
-The estimated cost of existing solution may be Rs 4000.
+## Estimated Cost
+The estimated cost of existing solution may be Rs4000
+
+## Reference website links
+• https://www.techradar.com/in/news/games-of-the-decade-techradars-favorite-games-from-the-last-ten-years • https://www.thegamer.com/arcade-games-2010s-past-decade-best-underrated/
+
+• https://www.instructables.com/living/video-games/projects/
+
+• https://howtomechatronics.com/projects/arduino-game-controller/
+
+• https://www.engineersgarage.com/tag/game/
+
+• https://forums.adafruit.com/viewforum.php?f=8
+
+• https://forum.arduino.cc/index.php?board=3.0
+
+• https://create.arduino.cc/projecthub/search?q=gaming+projects
+
+• https://www.youtube.com/results?search_query=gaming+projects+using+arduino
+
+• https://link.springer.com/chapter/10.1007/11788713_56
+
+• https://www.youtube.com/watch?v=kA_pbMR6jVs&app=desktop
+
+• https://create.arduino.cc/projecthub/AhmedAzouz/arduino-marble-maze-labyrinth-bd9ea6?ref=tag&ref_id=games&offset=14
+
+• https://www.hackster.io/projects/tags/games
+
+• https://www.electronicshub.org/arduino-project-ideas/
+
+• https://www.instructables.com/id/Gaming-Using-Arduino/
+
+
+
+
+
+
 
