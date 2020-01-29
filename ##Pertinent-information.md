@@ -86,6 +86,7 @@ A maze is a complex branching (multicursal) puzzle that includes choices of path
 ## **4.** Joystick
 A joystick is an input device consisting of a stick that pivots on a base and reports its angle or direction to the device it is controlling.
 
+![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/unnamed%20(3).jpg)
 
 ## **5.** Puzzle Games
 A puzzle is a game, problem, or toy that tests a person's ingenuity or knowledge. In a puzzle, the solver is expected to put pieces together in a logical way, in order to arrive at the correct or fun solution of the puzzle. There are different genres of puzzles, such as crossword puzzles, word-search puzzles, number puzzles, relational puzzles, or logic puzzles.
