@@ -81,6 +81,7 @@ A DC motor is any of a class of rotary electrical machines that converts direct 
 
 ## **3.** Maze Labyrinth
 A maze is a complex branching (multicursal) puzzle that includes choices of path and direction, may have multiple entrances and exits, and dead ends. A labyrinth is unicursal i.e. has only a single, non-branching path, which leads to the center then back out the same way, with only one entry/exit point.
+![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/unnamed%20(2).jpg)
 
 
 ## **4.** Joystick
