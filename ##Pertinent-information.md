@@ -75,6 +75,7 @@ A servo motor is an electrical device which can push or rotate an object with gr
 
 ## **2.** DC motor
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy. The most common types rely on the forces produced by magnetic fields. Nearly all types of DC motors have some internal mechanism, either electromechanical or electronic, to periodically change the direction of current in part of the motor.
+![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/unnamed%20(1).jpg)
 
 
 ## **3.** Maze Labyrinth
