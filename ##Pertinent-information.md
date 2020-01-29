@@ -71,6 +71,7 @@ Table 1 Information Collected by various sources
 ## Observations
 ## **1.**  Servo Motors
 A servo motor is an electrical device which can push or rotate an object with great precision. If you want to rotate and object at some specific angles or distance, then you use servo motor. It is just made up of simple motor which run through servo mechanism
+![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/unnamed.jpg)
 
 
 ## **2.** DC motor
