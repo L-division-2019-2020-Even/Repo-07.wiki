@@ -91,6 +91,7 @@ A joystick is an input device consisting of a stick that pivots on a base and re
 
 ## **5.** Puzzle Games
 A puzzle is a game, problem, or toy that tests a person's ingenuity or knowledge. In a puzzle, the solver is expected to put pieces together in a logical way, in order to arrive at the correct or fun solution of the puzzle. There are different genres of puzzles, such as crossword puzzles, word-search puzzles, number puzzles, relational puzzles, or logic puzzles.
+![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/unnamed%20(4).jpg)
 
 
 Estimated Cost
