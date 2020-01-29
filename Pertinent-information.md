@@ -84,18 +84,22 @@ A maze is a complex branching (multicursal) puzzle that includes choices of path
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/unnamed%20(2).jpg)
 
 
-## **4.** Joystick
-A joystick is an input device consisting of a stick that pivots on a base and reports its angle or direction to the device it is controlling.
+## **4.** pendulum management 
+Pendulum, body suspended from a fixed point so that it can swing back and forth under the influence of gravity. Pendulums are used to regulate the movement of clocks because the interval of time for each complete oscillation, called the period, is constant. The Italian scientist Galileo first noted 
+![](https://rukminim1.flixcart.com/image/416/416/jr83gy80/newton-cradle/b/8/z/newton-cradle-pendulum-swing-balance-ball-decoration-for-home-original-imafd2d6cxqbgdrf.jpeg?q=70)
 
-![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/unnamed%20(3).jpg)
 
 ## **5.** Puzzle Games
 A puzzle is a game, problem, or toy that tests a person's ingenuity or knowledge. In a puzzle, the solver is expected to put pieces together in a logical way, in order to arrive at the correct or fun solution of the puzzle. There are different genres of puzzles, such as crossword puzzles, word-search puzzles, number puzzles, relational puzzles, or logic puzzles.
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/unnamed%20(4).jpg)
 
+## Elevating bridge
+elevating bridge can be done bye using stepper motor
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcTZFd-uk6SdUh9wOzZlWwiM5qDSc_zJtGS4CldAQYswuKM0L-_z)
+
 
 ## Estimated Cost
-The estimated cost of existing solution may be Rs4000
+The estimated cost of existing solution may be Rs 4000
 
 ## Reference website links
 • https://www.techradar.com/in/news/games-of-the-decade-techradars-favorite-games-from-the-last-ten-years • https://www.thegamer.com/arcade-games-2010s-past-decade-best-underrated/
