@@ -56,7 +56,7 @@ and also slot to return the coin if declined ....
 ## 2.2 Function Tree
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/Screenshot%20(8).png)
 
-## 2.3 Clustering Fuction.
+## 2.3 Clustering Function.
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/Screenshot%20(11).png)
 
 ## 2.3.1 Sub system Identified .
