@@ -30,6 +30,13 @@ Welcome to the Repo-07 wiki!
 |01|gaming machine should be portable|
 |02|it must be entertaining for all aging groups|
 |03|it should be energy efficient and cost efficient|
+
+
+## 1.4 Identify constraints
+|slno|Constraints|
+|----|-----------|
+|01|size should be 2x2 and aprox height of a feet|
+|02| cost should be less than or equal to 4000 rupees|
 ## Problem definition version 1.3
  design a gaming machine (arcade)which must be entertaining for all aging groups above 3 years old. the machine should be cost efficient and also energy efficient. 
 the machine shall include some mechanical parts (features/operations)also.the machine should be portable.
