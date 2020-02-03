@@ -71,6 +71,7 @@ and also slot to return the coin if declined ....
  2. start the game.
  3. Play 
   4. end the Game.
+![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/WhatsApp%20Image%202020-01-31%20at%203.31.14%20PM.jpeg?raw=true)
   
 
  
