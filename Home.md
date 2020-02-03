@@ -95,9 +95,13 @@ and also slot to return the coin if declined ....
 ### 2.6.1 Weightage to objective
 |Sl.No|Objective|Weightage|
 |-----|---------|---------|
-|01|gaming machine should be portable|5
-|02|it must be entertaining for all aging groups|8
-|03|It must cost less than 4000 rupees|6
-|04|It must be safe to use |8
-|05|It must be stable physically baring working and dead load|5
+|01|it must be entertaining for all aging groups|9
+|02|It must be safe to use|8
+|03| It must be stable physically baring working and dead load|7
+|04| It must cost less than 4000 rupees|8
+|05|Gaming machine should be portable|5
 
+## 2.6.2 Pugh Chart
+|Objective|Concept-1|Concept-2|Concept-3|Concept-4|
+|---------|---------|---------|---------|---------|
+|
