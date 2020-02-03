@@ -80,6 +80,6 @@ and also slot to return the coin if declined ....
 ![Screenshot (3)](https://user-images.githubusercontent.com/60104914/73634569-7a9f2200-4687-11ea-8ed1-ec089b4ac37c.png)
 
 
- 
-
+## Concept-3
+![image](https://user-images.githubusercontent.com/60104914/73635971-ab348b00-468a-11ea-8e25-38d4fc99d867.png)
 
