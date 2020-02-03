@@ -29,7 +29,7 @@ Welcome to the Repo-07 wiki!
 |----|-----------|
 |01|gaming machine should be portable|
 |02|it must be entertaining for all aging groups|
-|03|it should be energy efficient and cost efficient|
+
 
 
 ## 1.4 Identify constraints
@@ -48,17 +48,17 @@ and also slot to return the coin if declined ....
 ## 2.1 Establishing functions
 |sl no| Functions|
 |-----|----------|
-|1|insert tokens|
-|2|accept coin|
-|3|detect coin|
-|4|store the coin|
-|5|pendulum management|
-|6|trap door|
-|7|rotating track |
-|8|elevating bridge|
-|9|elevating spikes|
-|10|status : indicators|
-|11|indicate game completion|
+|1|Insert tokens|
+|2|Accept Token|
+|3|Detect Token|
+|4|Store the Token|
+|5|Pendulum management|
+|6|Trap door|
+|7|Rotating Blade|
+|8|Elevating bridge|
+|9|Elevating/Retracting spikes|
+|10|Status indicators|
+|11|Indicate game completion|
 
 ## 2.2 Function Tree
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/Screenshot%20(8).png)
