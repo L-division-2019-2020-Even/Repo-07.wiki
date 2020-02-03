@@ -29,6 +29,9 @@ Welcome to the Repo-07 wiki!
 |----|-----------|
 |01|gaming machine should be portable|
 |02|it must be entertaining for all aging groups|
+|03|It must cost less than 4000 rupees|
+|04|It must be safe to use |
+|05|It must be stable physically baring working and dead load|
 
 
 
@@ -71,18 +74,30 @@ and also slot to return the coin if declined ....
  2. Start the game.
  3. Play 
   4. End the Game.
-## Morphological Chart
+## 2.4 Morphological Chart
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/Screenshot%20(24).png?raw=true)
-## Concept-1
+## 2.5.1 Concept-1
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/WhatsApp%20Image%202020-01-31%20at%203.31.14%20PM.jpeg?raw=true)
   
-## Concept-2
+## 2.5.2 Concept-2
 ![Screenshot (3)](https://user-images.githubusercontent.com/60104914/73634569-7a9f2200-4687-11ea-8ed1-ec089b4ac37c.png)
 
 
-## Concept-3
+## 2.5.3 Concept-3
 ![image](https://user-images.githubusercontent.com/60104914/73635971-ab348b00-468a-11ea-8e25-38d4fc99d867.png)
 
-## concept-4
+## 2.5.4 concept-4
 ![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-07/master/Screenshot%20(7).png)
+
+## 2.6 Concept Selection
+
+### 2.6.1 Weightage to objective
+|Sl.No|Objective|Weightage|
+|-----|---------|---------|
+|01|gaming machine should be portable|5
+|02|it must be entertaining for all aging groups|8
+|03|It must cost less than 4000 rupees|6
+|04|It must be safe to use |8
+|05|It must be stable physically baring working and dead load|5
+
