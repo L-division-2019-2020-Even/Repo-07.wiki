@@ -81,4 +81,4 @@ and also slot to return the coin if declined ....
 
 
 
- 
+ ![](https://raw.githubusercontent.com/L-division-2019-2020-Even/Repo-07/master/Screenshot_20200203-124027.jpg)
