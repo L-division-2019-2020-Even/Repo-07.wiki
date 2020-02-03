@@ -67,10 +67,10 @@ and also slot to return the coin if declined ....
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/Screenshot%20(11).png)
 
 ## 2.3.1 Sub system Identified .
- 1. creating the hurdles .
- 2. start the game.
+ 1. Creating the hurdles .
+ 2. Start the game.
  3. Play 
-  4. end the Game.
+  4. End the Game.
 ## Morphological Chart
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/Screenshot%20(24).png?raw=true)
 ## Concept-1
