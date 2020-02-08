@@ -98,10 +98,27 @@ and also slot to return the coin if declined ....
 |01|it must be entertaining for all aging groups|9
 |02|It must be safe to use|8
 |03| It must be stable physically baring working and dead load|7
-|04| It must cost less than 4000 rupees|8
+|04| It must cost less than 4000 rupees|6
 |05|Gaming machine should be portable|5
+|06|easy to fabrication|4|
 
 ## 2.6.2 Pugh Chart
 |Objective|Concept-1|Concept-2|Concept-3|Concept-4|
 |---------|---------|---------|---------|---------|
-|
+|entertainment|-|datum|++|+|
+|safety|+|datum|++|+|
+|stability|+|datum|++|+|
+|cost|-|datum|+|--|
+|portability|0|0|0|0|
+|fabrication|-|datum|++|+|
+|+score|15|0|56|28|
+|-score|19|0|0|12|
+|Total|-4|0|56|16|
+##2.6.3 Justification
+|concepts|objectives|score given|justification|
+|--------|----------|-----------|-------------|
+|concept 1|          |           |             |
+|          |entertainment|-| not that tricky|
+|           |safety|+|                       |
+|           | stability|+|less loose parts and rigid structure|
+|    |  
