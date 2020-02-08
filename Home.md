@@ -126,7 +126,13 @@ and also slot to return the coin if declined ....
 |          |entertainment|-| not that tricky|
 |           |safety|+|                       |
 |           | stability|+|less loose parts and rigid structure|
-|           |          | |                                    |
+|           |          | |  
+
+
+
+
+
+
 
 
 
