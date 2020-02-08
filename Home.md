@@ -114,11 +114,19 @@ and also slot to return the coin if declined ....
 |+score|15|0|56|28|
 |-score|19|0|0|12|
 |Total|-4|0|56|16|
+
+
+
 ##2.6.3 Justification
+
+
 |concepts|objectives|score given|justification|
 |--------|----------|-----------|-------------|
 |concept 1|          |           |             |
 |          |entertainment|-| not that tricky|
 |           |safety|+|                       |
 |           | stability|+|less loose parts and rigid structure|
-|    |  
+|           |          | |                                    |
+
+
+
