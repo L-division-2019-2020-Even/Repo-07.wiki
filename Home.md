@@ -117,7 +117,7 @@ and also slot to return the coin if declined ....
 
 
 
-##2.6.3 Justification
+2.6.3 Justification
 
 
 |concepts|objectives|score given|justification|
