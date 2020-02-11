@@ -146,10 +146,10 @@ and also slot to return the coin if declined ....
 | concept 4|    |||
 |          |entertainment|+|entertaining compared to rest|
 |          |safety|+|all hurdles are safe to operate without harming|
-|          |stability|-||
-|          |cost|0||
-|           |portability|0||
-||fabrication|+||
+|          |stability|-| some hurdles are not that physically stable to sustain existence independently|
+|          |cost|0|same cost as concept-2|
+|           |portability|0|All are equally portable|
+||fabrication|+|simpler to assemble  |
 
 
 
