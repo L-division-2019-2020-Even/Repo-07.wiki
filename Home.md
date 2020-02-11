@@ -126,7 +126,79 @@ and also slot to return the coin if declined ....
 |          |entertainment|-| not that tricky|
 |           |safety|+|                       |
 |           | stability|+|less loose parts and rigid structure|
-|           |          | |  
+|           |          | | 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2.6.4  Select Disign
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/IMG-20200211-WA0001.jpg?raw=true)
 
