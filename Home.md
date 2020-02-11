@@ -78,7 +78,7 @@ and also slot to return the coin if declined ....
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/Screenshot%20(64).png?raw=true)
 ## 2.5.1 Concept-1
 
-![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/WhatsApp%20Image%202020-01-31%20at%203.31.14%20PM.jpeg?raw=true)
+![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/concept-1%20new.jpeg?raw=true)
   
 ## 2.5.2 Concept-2
 ![Screenshot (3)](https://user-images.githubusercontent.com/60104914/73634569-7a9f2200-4687-11ea-8ed1-ec089b4ac37c.png)
