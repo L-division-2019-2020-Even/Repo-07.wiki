@@ -128,7 +128,7 @@ and also slot to return the coin if declined ....
 |           | stability|+|less loose parts and rigid structure|
 |           |          | |  
 
-![](IMG-20200211-WA0001.jpg)
+![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/IMG-20200211-WA0001.jpg?raw=true)
 
 
 
