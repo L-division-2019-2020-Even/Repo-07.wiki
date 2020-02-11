@@ -75,7 +75,7 @@ and also slot to return the coin if declined ....
  3. Play 
   4. End the Game.
 ## 2.4 Morphological Chart
-![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/Screenshot%20(24).png?raw=true)
+![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/Screenshot%20(64).png?raw=true)
 ## 2.5.1 Concept-1
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/WhatsApp%20Image%202020-01-31%20at%203.31.14%20PM.jpeg?raw=true)
