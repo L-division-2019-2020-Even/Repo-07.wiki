@@ -81,7 +81,7 @@ and also slot to return the coin if declined ....
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/concept-1%20new.jpeg?raw=true)
   
 ## 2.5.2 Concept-2
-![Screenshot (3)](https://user-images.githubusercontent.com/60104914/73634569-7a9f2200-4687-11ea-8ed1-ec089b4ac37c.png)
+![](https://user-images.githubusercontent.com/60104914/73635971-ab348b00-468a-11ea-8e25-38d4fc99d867.png)
 
 
 ## 2.5.3 Concept-3
