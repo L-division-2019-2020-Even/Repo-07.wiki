@@ -126,8 +126,30 @@ and also slot to return the coin if declined ....
 |          |entertainment|-| not that tricky|
 |           |safety|+|                       |
 |           | stability|+|less loose parts and rigid structure|
-|           |          | | 
-
+|           |  cost |- | |
+|           | portability|0| |
+|           | fabrication|-|  |
+|concept 2|            |         |           |
+|          |entertainment|datum||
+|          |safety|datum||
+|          |stability|datum||
+|          |cost|datum||
+|          |portability|0||
+|          |fabrication|datum||
+|concept 3|          |||
+|         |entertainment|++||
+|         |safety|++||
+|         |stability|++||
+|         |cost|+||
+|         |portability|0||
+|         |fabrication|++||
+| concept 4|    |||
+|          |entertainment|+||
+|          |safety|+||
+|          |stability|-||
+|          |cost|0||
+|           |portability|0||
+||fabrication|+||
 
 
 
@@ -200,7 +222,7 @@ and also slot to return the coin if declined ....
 
 2.6.4  Select Disign
 
-![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/IMG-20200211-WA0001.jpg?raw=true)
+
 ![](https://github.com/L-division-2019-2020-Even/Repo-07/blob/master/IMG_20200211_131509.jpg)
 
 
