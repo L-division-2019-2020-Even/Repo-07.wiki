@@ -123,29 +123,29 @@ and also slot to return the coin if declined ....
 |concepts|objectives|score given|justification|
 |--------|----------|-----------|-------------|
 |concept 1|          |           |             |
-|          |entertainment|-| not that tricky|
-|           |safety|+|                       |
+|          |entertainment|-| not that tricky to entertain|
+|           |safety|+|no sharp parts to damage|
 |           | stability|+|less loose parts and rigid structure|
-|           |  cost |- | |
-|           | portability|0| |
-|           | fabrication|-|  |
+|           |  cost |-|parts are not easy to make (cost) |
+|           | portability|0| all are equally portable|
+|           | fabrication|-| not that easy to fabricate |
 |concept 2|            |         |           |
 |          |entertainment|datum||
 |          |safety|datum||
 |          |stability|datum||
 |          |cost|datum||
-|          |portability|0||
+|          |portability|0|all are equally portable|
 |          |fabrication|datum||
 |concept 3|          |||
-|         |entertainment|++||
-|         |safety|++||
-|         |stability|++||
-|         |cost|+||
-|         |portability|0||
-|         |fabrication|++||
+|         |entertainment|++|Not easy to complete so tricky|
+|         |safety|++|parts are not harmful to player|
+|         |stability|++| much stable structure of obstacle|
+|         |cost|+|Pats are easily available and manufacture easily|
+|         |portability|0| all are equally portable|
+|         |fabrication|++|Much easier to fabricate and assemble |
 | concept 4|    |||
-|          |entertainment|+||
-|          |safety|+||
+|          |entertainment|+|entertaining compared to rest|
+|          |safety|+|all hurdles are safe to operate without harming|
 |          |stability|-||
 |          |cost|0||
 |           |portability|0||
